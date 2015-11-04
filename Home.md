@@ -1,4 +1,4 @@
-# Attendance
+# House Points
 
 ## Overview
 
